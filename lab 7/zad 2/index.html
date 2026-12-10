@@ -191,7 +191,7 @@
             currentSlide = index;
             track.style.transform = 'translateX(-' + (currentSlide * 25.5) + '%)';
             for (var i = 0; i < dots.length; i++) {
-                dots[i].classList.toggle('active', i === currentSlide);
+                dots[i].classList.toggle('active', i == currentSlide);
             }
         }
 
